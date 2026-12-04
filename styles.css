@@ -1,0 +1,28 @@
+:root {
+  --ink: #2b2620;
+  --muted: #6f655a;
+  --bg: #faf6ef;
+  --card: #fffdf8;
+  --terra: #c05b2e;
+  --line: #e5dccb;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Georgia, "Times New Roman", serif; color: var(--ink); background: var(--bg); line-height: 1.6; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+a { color: var(--terra); }
+.site-header { padding: 64px 0 32px; border-bottom: 1px solid var(--line); }
+.eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: 13px; color: var(--terra); margin: 0 0 8px; font-family: system-ui, sans-serif; }
+h1 { font-size: clamp(32px, 5vw, 46px); line-height: 1.1; margin: 0 0 12px; }
+.lede { font-size: 18px; color: var(--muted); max-width: 620px; }
+.links a { margin-right: 18px; font-family: system-ui, sans-serif; font-size: 15px; }
+.event { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 28px; margin: 32px 0; }
+.event .date { font-family: system-ui, sans-serif; font-size: 14px; color: var(--terra); margin: 0 0 6px; }
+.event h2 { font-size: 28px; margin: 0 0 10px; }
+.event dl { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 24px; margin: 20px 0; }
+.event dl div { border-top: 1px solid var(--line); padding-top: 8px; }
+.event dt { font-family: system-ui, sans-serif; font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.event dd { margin: 2px 0 0; font-size: 17px; }
+.club { padding: 8px 0 40px; }
+.club h2 { font-size: 26px; }
+footer { padding: 24px 20px 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; font-family: system-ui, sans-serif; }
+@media (max-width: 640px) { .event dl { grid-template-columns: 1fr; } }
